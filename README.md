@@ -1,5 +1,12 @@
 # بومة دار / صحراء دار — Buma Dar & Sahra Dar
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [⬇️ `buma-dar-font-v1.0.0.zip`](https://github.com/owlsfiles-ai/buma-dar-font/releases/download/v1.0.0/buma-dar-font-v1.0.0.zip)
+- [صفحة الإصدارات | Releases](https://github.com/owlsfiles-ai/buma-dar-font/releases)
+<!-- downloads:end -->
+
 بديل حر وظيفيًا لخطوط العناوين النسخية الحديثة ذات الأنماط الخمسة (من صنف «المملكة» وظيفةً لا رسمًا ولا اسمًا).
 
 **الأنماط:** Light · Regular · Medium · Bold · ExtraBold — خمسة أنماط لكل إصدار
